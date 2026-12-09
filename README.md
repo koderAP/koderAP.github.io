@@ -72,11 +72,11 @@ Interactive horizontal slider featuring three core competencies:
 3. **Research Interests** - OS optimization, memory management, LLM reasoning
 
 ### 🚀 Featured Projects
-Comprehensive project showcase with filtering system:
-- **Linux Kernel Development**: Gang scheduler, resource tracker, device drivers
-- **Artificial Intelligence**: Havannah game AI, disaster classification, educational games
-- **Networking**: SDN with Ryu, socket programming, TCP-like UDP implementation
-- **System Programming**: Smart block device drivers, terminal algorithms
+Twelve repositories selected for an engineer and ML researcher profile:
+- **ML research**: TickSSM, netcond, Spectral Sentinels
+- **Systems research**: SHI-PLA learned index, multiple-descriptions coding
+- **Systems engineering**: MyHarness, Linux gang scheduler, smart block driver, kernel resource tracker, AEGIS
+- **Networking**: congestion-aware Ryu routing, TCP Reno and Cubic over UDP
 
 ### 🛠 Skills & Technologies
 Dynamic technology slider showcasing expertise in:

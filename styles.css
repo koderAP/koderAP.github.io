@@ -1800,7 +1800,7 @@ section {
     background: var(--bg-primary);
     border: 2px solid var(--border-color);
     border-radius: 25px;
-    color: #2d3748;
+    color: var(--text-primary);
     font-weight: 500;
     cursor: pointer;
     transition: var(--transition);
