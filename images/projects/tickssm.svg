@@ -1,9 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
-  <rect width="800" height="450" fill="#1c1917"/>
-  <rect width="10" height="450" fill="#ff7849"/>
-  <circle cx="680" cy="80" r="90" fill="#2a2420"/>
-  <circle cx="720" cy="360" r="140" fill="#241f1c"/>
-  <text x="48" y="180" fill="#ff7849" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" letter-spacing="3">ML RESEARCH</text>
-  <text x="48" y="248" fill="#faf7f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="700">TickSSM</text>
-  <text x="48" y="300" fill="#d6d3d1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24">Order-flow state space</text>
+  <rect width="800" height="450" fill="#171311"/>
+
+  <g opacity="0.35" stroke="#3a2e28" stroke-width="1">
+    <path d="M40 120 H760 M40 200 H760 M40 280 H760"/>
+    <path d="M120 70 V360 M280 70 V360 M440 70 V360 M600 70 V360"/>
+  </g>
+  <path d="M48 210 C 140 208, 180 176, 250 168 S 360 140, 430 118 S 560 92, 660 84 S 740 78, 760 74" fill="none" stroke="#ffd7c4" stroke-width="3"/>
+  <path d="M48 224 C 150 220, 190 190, 260 180 S 370 154, 440 132 S 570 104, 670 96 S 740 90, 768 86" fill="none" stroke="#ff7849" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#ff7849">
+    <circle cx="260" cy="180" r="6"/>
+    <circle cx="440" cy="132" r="6"/>
+    <circle cx="670" cy="96" r="6"/>
+  </g>
+  <rect x="56" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <rect x="78" y="310" width="8" height="20" rx="2" fill="#6b4638"/>
+  <rect x="100" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <rect x="122" y="298" width="8" height="32" rx="2" fill="#c45c32"/>
+  <rect x="144" y="316" width="8" height="14" rx="2" fill="#6b4638"/>
+  <rect x="166" y="283" width="8" height="47" rx="2" fill="#ff7849"/>
+  <rect x="188" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <rect x="210" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <rect x="232" y="269" width="8" height="61" rx="2" fill="#ff7849"/>
+  <rect x="254" y="311" width="8" height="19" rx="2" fill="#6b4638"/>
+  <rect x="276" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <rect x="298" y="302" width="8" height="28" rx="2" fill="#c45c32"/>
+  <rect x="320" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <rect x="342" y="260" width="8" height="70" rx="2" fill="#ff7849"/>
+  <rect x="364" y="309" width="8" height="21" rx="2" fill="#c45c32"/>
+  <rect x="386" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <rect x="408" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <rect x="430" y="292" width="8" height="38" rx="2" fill="#c45c32"/>
+  <rect x="452" y="317" width="8" height="13" rx="2" fill="#6b4638"/>
+  <rect x="474" y="304" width="8" height="26" rx="2" fill="#c45c32"/>
+  <rect x="496" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <rect x="518" y="275" width="8" height="55" rx="2" fill="#ff7849"/>
+  <rect x="540" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <rect x="562" y="313" width="8" height="17" rx="2" fill="#6b4638"/>
+  <rect x="584" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <rect x="606" y="286" width="8" height="44" rx="2" fill="#ff7849"/>
+  <rect x="628" y="317" width="8" height="13" rx="2" fill="#6b4638"/>
+  <rect x="650" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <rect x="672" y="301" width="8" height="29" rx="2" fill="#c45c32"/>
+  <rect x="694" y="318" width="8" height="12" rx="2" fill="#6b4638"/>
+  <text x="48" y="400" fill="#e7d6cc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="1.5">TickSSM</text>
+  <text x="168" y="400" fill="#a89084" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">order flow → latent state</text>
+
 </svg>

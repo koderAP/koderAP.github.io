@@ -1,9 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
-  <rect width="800" height="450" fill="#1c1917"/>
-  <rect width="10" height="450" fill="#ff7849"/>
-  <circle cx="680" cy="80" r="90" fill="#2a2420"/>
-  <circle cx="720" cy="360" r="140" fill="#241f1c"/>
-  <text x="48" y="180" fill="#ff7849" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" letter-spacing="3">SYSTEMS</text>
-  <text x="48" y="248" fill="#faf7f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="700">MyHarness</text>
-  <text x="48" y="300" fill="#d6d3d1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24">Agent control plane</text>
+  <rect width="800" height="450" fill="#14110f"/>
+
+  <rect x="48" y="64" width="520" height="78" rx="14" fill="#241c18"/>
+  <rect x="48" y="162" width="520" height="78" rx="14" fill="#241c18"/>
+  <rect x="48" y="260" width="520" height="78" rx="14" fill="#241c18"/>
+  <text x="68" y="96" fill="#cbb8ac" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">run / audit</text>
+  <text x="68" y="194" fill="#cbb8ac" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">run / patch</text>
+  <text x="68" y="292" fill="#cbb8ac" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">run / tests</text>
+  <rect x="68" y="106" width="430" height="16" rx="8" fill="#3a2c26"/>
+  <rect x="68" y="204" width="430" height="16" rx="8" fill="#3a2c26"/>
+  <rect x="68" y="302" width="430" height="16" rx="8" fill="#3a2c26"/>
+  <rect x="68" y="106" width="360" height="16" rx="8" fill="#ff7849"/>
+  <rect x="68" y="204" width="210" height="16" rx="8" fill="#ffb089"/>
+  <rect x="68" y="302" width="90" height="16" rx="8" fill="#8c5a42"/>
+  <path d="M428 78 V128" stroke="#fff7f2" stroke-width="3" stroke-dasharray="4 4"/>
+  <rect x="412" y="96" width="64" height="28" rx="6" fill="#ff7849"/>
+  <text x="424" y="115" fill="#1a1412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">KILL</text>
+  <path d="M250 190 l8 8 16-18" fill="none" stroke="#ffd7c4" stroke-width="3" stroke-linecap="round"/>
+  <rect x="610" y="64" width="142" height="274" rx="16" fill="#241c18"/>
+  <text x="632" y="110" fill="#a89084" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" letter-spacing="1">USD CAP</text>
+  <text x="628" y="176" fill="#fff7f2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="42" font-weight="700">$0.50</text>
+  <text x="632" y="214" fill="#ff7849" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">hard stop</text>
+  <rect x="632" y="246" width="98" height="10" rx="5" fill="#3a2c26"/>
+  <rect x="632" y="246" width="84" height="10" rx="5" fill="#ff7849"/>
+  <text x="48" y="390" fill="#fff7f2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">MyHarness</text>
+  <text x="196" y="390" fill="#a89084" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">budget, log, worktree</text>
+
 </svg>

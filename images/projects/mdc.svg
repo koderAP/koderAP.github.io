@@ -1,9 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
-  <rect width="800" height="450" fill="#1c1917"/>
-  <rect width="10" height="450" fill="#ff7849"/>
-  <circle cx="680" cy="80" r="90" fill="#2a2420"/>
-  <circle cx="720" cy="360" r="140" fill="#241f1c"/>
-  <text x="48" y="180" fill="#ff7849" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" letter-spacing="3">MEDIA RESEARCH</text>
-  <text x="48" y="248" fill="#faf7f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="700">FA-HMDC</text>
-  <text x="48" y="300" fill="#d6d3d1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24">Multiple descriptions</text>
+  <rect width="800" height="450" fill="#f4ece4"/>
+
+  <g>
+    <!-- original -->
+    <rect x="48" y="70" width="150" height="190" rx="8" fill="#1a1412"/>
+    <g fill="#ff7849">
+      <rect x="64" y="88" width="54" height="36" rx="3"/>
+      <rect x="126" y="88" width="54" height="36" rx="3" opacity="0.45"/>
+      <rect x="64" y="132" width="54" height="36" rx="3" opacity="0.45"/>
+      <rect x="126" y="132" width="54" height="36" rx="3"/>
+      <rect x="64" y="176" width="54" height="36" rx="3"/>
+      <rect x="126" y="176" width="54" height="36" rx="3" opacity="0.45"/>
+      <rect x="64" y="210" width="54" height="32" rx="3" opacity="0.45"/>
+      <rect x="126" y="210" width="54" height="32" rx="3"/>
+    </g>
+  </g>
+  <text x="48" y="286" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">source</text>
+  <!-- description A lost -->
+  <rect x="280" y="70" width="70" height="190" rx="8" fill="#1a1412"/>
+  <g fill="#ff7849">
+    <rect x="292" y="88" width="46" height="36" rx="3"/>
+    <rect x="292" y="132" width="46" height="36" rx="3" opacity="0.25"/>
+    <rect x="292" y="176" width="46" height="36" rx="3"/>
+    <rect x="292" y="210" width="46" height="32" rx="3" opacity="0.25"/>
+  </g>
+  <path d="M292 100 l46 22 M338 100 l-46 22" stroke="#9a3412" stroke-width="4"/>
+  <text x="268" y="286" fill="#9a3412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">desc A lost</text>
+  <rect x="390" y="70" width="70" height="190" rx="8" fill="#1a1412"/>
+  <g fill="#ff7849" opacity="0.85">
+    <rect x="402" y="88" width="46" height="36" rx="3" opacity="0.4"/>
+    <rect x="402" y="132" width="46" height="36" rx="3"/>
+    <rect x="402" y="176" width="46" height="36" rx="3" opacity="0.4"/>
+    <rect x="402" y="210" width="46" height="32" rx="3"/>
+  </g>
+  <text x="390" y="286" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">desc B</text>
+  <path d="M480 160 H540" stroke="#1a1412" stroke-width="3"/>
+  <path d="M528 150 l16 10 -16 10" fill="#1a1412"/>
+  <!-- reconstruction -->
+  <rect x="560" y="70" width="180" height="190" rx="8" fill="#1a1412"/>
+  <g fill="#ff7849">
+    <rect x="576" y="88" width="64" height="36" rx="3" opacity="0.3"/>
+    <rect x="652" y="88" width="70" height="36" rx="3" opacity="0.55"/>
+    <rect x="576" y="132" width="64" height="36" rx="3"/>
+    <rect x="652" y="132" width="70" height="36" rx="3" opacity="0.35"/>
+    <rect x="576" y="176" width="64" height="36" rx="3" opacity="0.3"/>
+    <rect x="652" y="176" width="70" height="36" rx="3"/>
+    <rect x="576" y="210" width="64" height="32" rx="3"/>
+    <rect x="652" y="210" width="70" height="32" rx="3" opacity="0.4"/>
+  </g>
+  <text x="560" y="286" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">reconstructed</text>
+  <text x="48" y="380" fill="#1a1412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">Multiple descriptions</text>
+  <text x="340" y="380" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">one description can drop</text>
+
 </svg>

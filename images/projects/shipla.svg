@@ -1,9 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
-  <rect width="800" height="450" fill="#1c1917"/>
-  <rect width="10" height="450" fill="#ff7849"/>
-  <circle cx="680" cy="80" r="90" fill="#2a2420"/>
-  <circle cx="720" cy="360" r="140" fill="#241f1c"/>
-  <text x="48" y="180" fill="#ff7849" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" letter-spacing="3">SYSTEMS RESEARCH</text>
-  <text x="48" y="248" fill="#faf7f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="700">SHI-PLA</text>
-  <text x="48" y="300" fill="#d6d3d1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24">History-independent index</text>
+  <rect width="800" height="450" fill="#f4ece4"/>
+
+  <path d="M70 360 H740 M70 80 V360" stroke="#d9cfc4" stroke-width="2"/>
+  <path d="M90 300 L210 286 L250 250 L390 242 L430 168 L590 156 L640 96 L730 88" fill="none" stroke="#1a1412" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M90 300 L210 286 L250 250 L390 242 L430 168 L590 156 L640 96 L730 88" fill="none" stroke="#ff7849" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#1a1412">
+    <rect x="80" y="290" width="20" height="20" rx="3"/>
+    <rect x="200" y="276" width="20" height="20" rx="3"/>
+    <rect x="240" y="240" width="20" height="20" rx="3"/>
+    <rect x="380" y="232" width="20" height="20" rx="3"/>
+    <rect x="420" y="158" width="20" height="20" rx="3"/>
+    <rect x="580" y="146" width="20" height="20" rx="3"/>
+    <rect x="630" y="86" width="20" height="20" rx="3"/>
+    <rect x="720" y="78" width="20" height="20" rx="3"/>
+  </g>
+  <g fill="#ff7849">
+    <rect x="86" y="296" width="8" height="8"/>
+    <rect x="206" y="282" width="8" height="8"/>
+    <rect x="246" y="246" width="8" height="8"/>
+    <rect x="386" y="238" width="8" height="8"/>
+    <rect x="426" y="164" width="8" height="8"/>
+    <rect x="586" y="152" width="8" height="8"/>
+    <rect x="636" y="92" width="8" height="8"/>
+    <rect x="726" y="84" width="8" height="8"/>
+  </g>
+  <!-- deleted key sits on the same segment -->
+  <g stroke="#ff7849" stroke-width="3" fill="none">
+    <circle cx="510" cy="162" r="16"/>
+    <path d="M500 152 L520 172 M520 152 L500 172"/>
+  </g>
+  <path d="M526 150 H620" stroke="#ff7849" stroke-width="2"/>
+  <text x="626" y="146" fill="#9a3412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">same line</text>
+  <text x="70" y="414" fill="#1a1412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">SHI-PLA</text>
+  <text x="190" y="414" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">history-independent learned index</text>
+
 </svg>
