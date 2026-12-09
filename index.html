@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anubhav Pandey</title>
-    <meta name="description" content="Anubhav Pandey - System Programmer, Linux Kernel Developer, and AI Enthusiast. Computer Science student at IIT Delhi specializing in operating systems, parallel computing, and machine learning.">
+    <meta name="description" content="Anubhav Pandey, CSE at IIT Delhi. ML research on continuous-time models and learned indexes, and systems work in the Linux kernel and agent runtimes.">
     <meta name="keywords" content="Anubhav Pandey, System Programming, Linux Kernel, Machine Learning, AI, Operating Systems, IIT Delhi, Computer Science">
     
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Anubhav Pandey">
-    <meta property="og:description" content="Computer Science student at IIT Delhi specializing in Linux kernel development, ML, and artificial intelligence systems.">
+    <meta property="og:description" content="CSE at IIT Delhi. Continuous-time models, learned indexes, Linux kernel work, and agent runtimes.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://koderap.github.io">
     
@@ -25,7 +25,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     
     <!-- Styles -->
-    <link rel="stylesheet" href="styles.css?v=2025-06-15-force">
+    <link rel="stylesheet" href="styles.css?v=2026-12-09-cards">
     
     <!-- Analytics (optional) -->
     <!-- Add your Google Analytics or other tracking code here -->
@@ -77,9 +77,9 @@
                         I'm a <span class="typewriter">System Programmer</span>
                     </p>
                     <p class="hero-description">
-                        Computer Science student at IIT Delhi passionate about building robust systems 
-                        from the ground up. I specialize in Linux kernel development, LLM Reasoning, 
-                        and machine learning systems.
+                        Computer Science student at IIT Delhi. I build systems in the Linux kernel
+                        and agent runtimes, and I do ML research on continuous-time models,
+                        learned indexes, and network traffic.
                     </p>
                     
                     <div class="hero-buttons">
@@ -162,9 +162,9 @@
                             </div>
                             <h3>AI & Machine Learning</h3>
                             <p>
-                                Developing intelligent solutions using machine learning and deep learning 
-                                techniques. From computer vision to game AI, I create AI-powered applications 
-                                that solve complex problems.
+                                Research on continuous-time state-space models, history-independent
+                                learned indexes, and generative models of network traffic, with
+                                careful evaluation against strong baselines.
                             </p>
                         </div>
                         
@@ -198,367 +198,393 @@
                 <span class="section-tag">My Work</span>
                 <h2 class="section-title">Featured Projects</h2>
                 <p class="section-description">
-                    A collection of my best work showcasing various technologies and problem-solving approaches.
+                    Twelve public repositories chosen for research and systems work:
+                    continuous-time models, learned indexes, the Linux kernel, and agent runtimes.
                 </p>
             </div>
             
             <div class="project-filters">
-                <button class="filter-btn active" data-filter="all">All Projects</button>
-                <button class="filter-btn" data-filter="system">System Programming</button>
-                <button class="filter-btn" data-filter="ai">AI/ML</button>
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="research">Research</button>
+                <button class="filter-btn" data-filter="systems">Systems</button>
+                <button class="filter-btn" data-filter="ml">Machine Learning</button>
                 <button class="filter-btn" data-filter="networking">Networking</button>
             </div>
             
             <div class="projects-grid">
-                <!-- Linux Kernel Gang Scheduler -->
-                <div class="project-card" data-category="system">
+                <article class="project-card" data-category="research ml">
                     <div class="project-image">
-                        <img src="images/projects/tux.png" alt="Linux Kernel Gang Scheduler" class="project-img">
+                        <img src="images/projects/tickssm.svg" alt="TickSSM continuous-time order-flow model" class="project-img">
                         <div class="project-overlay">
                             <div class="project-links">
-                                <a href="https://github.com/koderAP/Linux-Kernel-Gang-Scheduler" target="_blank" rel="noopener" class="project-link">
+                                <a href="https://github.com/koderAP/tickssm" target="_blank" rel="noopener" class="project-link" aria-label="TickSSM source">
                                     <i class="fab fa-github"></i>
                                 </a>
-                                <a href="https://github.com/koderAP/Linux-Kernel-Gang-Scheduler" target="_blank" rel="noopener" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-tech-stack">
-                            <span class="tech-tag">C</span>
-                            <span class="tech-tag">Linux Kernel</span>
-                            <span class="tech-tag">Scheduling Algorithms</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Linux Kernel Gang Scheduler</h3>
-                        <p class="project-description">
-                            Advanced implementation of gang scheduling algorithm in Linux kernel, enabling 
-                            coordinated scheduling of parallel processes for improved system performance 
-                            and reduced context switching overhead in multi-core environments.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">Gang Scheduling</span>
-                            <span class="feature-tag">Kernel Development</span>
-                            <span class="feature-tag">Performance Optimization</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Havannah Game AI -->
-                <div class="project-card" data-category="ai">
-                    <div class="project-image">
-                        <img src="images/projects/havanah.png" alt="Havannah Game AI Agent" class="project-img">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/koderAP/Havannah-Game-AI" target="_blank" rel="noopener" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="https://github.com/koderAP/Havannah-Game-AI" target="_blank" rel="noopener" class="project-link">
+                                <a href="https://huggingface.co/koderAP/TickSSM-v2-2.7M" target="_blank" rel="noopener" class="project-link" aria-label="TickSSM writeup">
                                     <i class="fas fa-external-link-alt"></i>
                                 </a>
                             </div>
                         </div>
                         <div class="project-tech-stack">
                             <span class="tech-tag">Python</span>
-                            <span class="tech-tag">AI</span>
-                            <span class="tech-tag">Game Theory</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Havannah Game AI Agent</h3>
-                        <p class="project-description">
-                            Sophisticated AI implementation using Monte Carlo Tree Search, minimax algorithms, 
-                            and heuristic evaluation functions for competitive Havannah gameplay.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">MCTS Algorithm</span>
-                            <span class="feature-tag">Game AI</span>
-                            <span class="feature-tag">Alpha-Beta Pruning</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Smart Block Device Driver -->
-                <div class="project-card" data-category="system">
-                    <div class="project-image">
-                        <img src="images/projects/device-driver.png" alt="Smart Block Device Driver" class="project-img">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/koderAP/Smart-Block-DeviceDriver" target="_blank" rel="noopener" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="https://github.com/koderAP/Smart-Block-DeviceDriver" target="_blank" rel="noopener" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-tech-stack">
-                            <span class="tech-tag">C</span>
-                            <span class="tech-tag">Linux Kernel</span>
-                            <span class="tech-tag">Device Drivers</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Smart Block Device Driver</h3>
-                        <p class="project-description">
-                            Sophisticated Linux kernel module implementing intelligent caching mechanisms 
-                            and performance optimization for block-level data management.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">Block Device</span>
-                            <span class="feature-tag">Intelligent Caching</span>
-                            <span class="feature-tag">Performance Optimization</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- SDN with Ryu -->
-                <div class="project-card" data-category="networking">
-                    <div class="project-image">
-                        <img src="images/projects/sdn.png" alt="Software Defined Networking with Ryu" class="project-img">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/koderAP/SDN-with-RYU" target="_blank" rel="noopener" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="https://github.com/koderAP/SDN-with-RYU" target="_blank" rel="noopener" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">SDN</span>
-                            <span class="tech-tag">Networking</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Software Defined Networking with Ryu</h3>
-                        <p class="project-description">
-                            Implementation of SDN controller using Ryu framework for programmable network management, 
-                            traffic engineering, and dynamic network control.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">SDN Controller</span>
-                            <span class="feature-tag">Network Programming</span>
-                            <span class="feature-tag">Traffic Control</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Socket Programming C++ -->
-                <div class="project-card" data-category="networking">
-                    <div class="project-image">
-                        <img src="images/projects/mergesort.jpg" alt="Socket Programming in C++" class="project-img">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/koderAP/Socket-programing-cpp" target="_blank" rel="noopener" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="https://github.com/koderAP/Socket-programing-cpp" target="_blank" rel="noopener" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-tech-stack">
+                            <span class="tech-tag">PyTorch</span>
                             <span class="tech-tag">C++</span>
-                            <span class="tech-tag">Socket Programming</span>
-                            <span class="tech-tag">Network Communication</span>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Socket Programming in C++</h3>
-                        <p class="project-description">
-                            Comprehensive implementation of socket programming concepts in C++, featuring 
-                            client-server architecture, multi-threaded communication, and efficient 
-                            network protocol handling for robust distributed applications.
-                        </p>
+                        <p class="project-category">Machine learning research</p>
+                        <h3 class="project-title">TickSSM</h3>
+                        <p class="project-description">Self-supervised continuous-time state-space model for high-frequency order flow. It keeps an exact O(1) step and a 171 KB recurrent state at 2.73 million parameters. A clock-time head forecasts volatility and jump risk, and on held-out futures it leads HAR, LightGBM, and larger time-series foundation models.</p>
                         <div class="project-features">
-                            <span class="feature-tag">Client-Server Architecture</span>
-                            <span class="feature-tag">Multi-threading</span>
-                            <span class="feature-tag">Network Protocols</span>
+                            <span class="feature-tag">O(1) per tick</span>
+                            <span class="feature-tag">2.73M parameters</span>
+                            <span class="feature-tag">Volatility forecasting</span>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- TCP-Like-UDP -->
-                <div class="project-card" data-category="networking">
+                <article class="project-card" data-category="research systems">
                     <div class="project-image">
-                        <img src="images/projects/kws.jpg" alt="TCP-Like-UDP Implementation" class="project-img">
+                        <img src="images/projects/shipla.svg" alt="SHI-PLA history-independent learned index" class="project-img">
                         <div class="project-overlay">
                             <div class="project-links">
-                                <a href="https://github.com/koderAP/TCP-Like-UDP" target="_blank" rel="noopener" class="project-link">
+                                <a href="https://github.com/koderAP/shi-pla-icde2027" target="_blank" rel="noopener" class="project-link" aria-label="SHI-PLA source">
                                     <i class="fab fa-github"></i>
                                 </a>
-                                <a href="https://github.com/koderAP/TCP-Like-UDP" target="_blank" rel="noopener" class="project-link">
+                                <a href="https://github.com/koderAP/shi-pla-icde2027/blob/main/paper/ieee.pdf" target="_blank" rel="noopener" class="project-link" aria-label="SHI-PLA writeup">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">C++17</span>
+                            <span class="tech-tag">Learned indexes</span>
+                            <span class="tech-tag">SOSD</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-category">Systems research</p>
+                        <h3 class="project-title">SHI-PLA</h3>
+                        <p class="project-description">Artifact for an ICDE 2027 submission on strongly history-independent learned indexes. A piecewise-linear model stays byte-identical after deletes. The C++17 code includes SOSD probes and a fuzzer that checks four thousand serialization identities.</p>
+                        <div class="project-features">
+                            <span class="feature-tag">History independence</span>
+                            <span class="feature-tag">Byte-identical deletes</span>
+                            <span class="feature-tag">Fuzzer</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="systems ml">
+                    <div class="project-image">
+                        <img src="images/projects/myharness.svg" alt="MyHarness coding-agent control plane" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/koderAP/MyHarness" target="_blank" rel="noopener" class="project-link" aria-label="MyHarness source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://github.com/koderAP/MyHarness/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener" class="project-link" aria-label="MyHarness writeup">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">Go</span>
+                            <span class="tech-tag">SQLite</span>
+                            <span class="tech-tag">Agents</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-category">Systems engineering</p>
+                        <h3 class="project-title">MyHarness</h3>
+                        <p class="project-description">Go control plane for coding agents, including Codex, Claude Code, Cursor, and local models. It enforces live USD and token caps, writes a hash-chained SQLite event log, isolates each run in a git worktree, and routes work through a local 1.7B model with best-of-N.</p>
+                        <div class="project-features">
+                            <span class="feature-tag">Hard budget caps</span>
+                            <span class="feature-tag">Hash-chained log</span>
+                            <span class="feature-tag">Local 1.7B router</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="research ml networking">
+                    <div class="project-image">
+                        <img src="images/projects/netcond.svg" alt="netcond network-conditioned traffic model" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/koderAP/netcond" target="_blank" rel="noopener" class="project-link" aria-label="netcond source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://github.com/koderAP/netcond/blob/main/docs/DESIGN.md" target="_blank" rel="noopener" class="project-link" aria-label="netcond writeup">
                                     <i class="fas fa-external-link-alt"></i>
                                 </a>
                             </div>
                         </div>
                         <div class="project-tech-stack">
                             <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Network Programming</span>
-                            <span class="tech-tag">Protocol Design</span>
+                            <span class="tech-tag">Temporal point processes</span>
+                            <span class="tech-tag">Causal models</span>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">TCP-Like-UDP Implementation</h3>
-                        <p class="project-description">
-                            Custom implementation of reliable communication protocol over UDP, featuring 
-                            TCP-like functionality including flow control, congestion control, and 
-                            error detection mechanisms for robust network communication.
-                        </p>
+                        <p class="project-category">Machine learning research</p>
+                        <h3 class="project-title">netcond</h3>
+                        <p class="project-description">Marked temporal point process trained on interventional traces, so generated traffic is conditioned on a chosen network. It produces DASH-like sessions under a named WAN, including counterfactual RTT and congestion that connection replay cannot change.</p>
                         <div class="project-features">
-                            <span class="feature-tag">Reliable Communication</span>
-                            <span class="feature-tag">Flow Control</span>
-                            <span class="feature-tag">Protocol Implementation</span>
+                            <span class="feature-tag">do(c) training</span>
+                            <span class="feature-tag">Counterfactual RTT</span>
+                            <span class="feature-tag">Session-level Tmix baseline</span>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- Disaster Classification -->
-                <div class="project-card" data-category="ai">
+                <article class="project-card" data-category="research ml networking">
                     <div class="project-image">
-                        <img src="images/projects/ann.png" alt="Disaster Classification" class="project-img">
+                        <img src="images/projects/whisper.svg" alt="Spectral Sentinels adversarial audit of Whisper" class="project-img">
                         <div class="project-overlay">
                             <div class="project-links">
-                                <a href="https://github.com/koderAP/DisasterClassification" target="_blank" rel="noopener" class="project-link">
+                                <a href="https://github.com/koderAP/Whisper-Spectral-Sentinels" target="_blank" rel="noopener" class="project-link" aria-label="Spectral Sentinels source">
                                     <i class="fab fa-github"></i>
                                 </a>
-                                <a href="https://github.com/koderAP/DisasterClassification" target="_blank" rel="noopener" class="project-link">
+                                <a href="https://github.com/koderAP/Whisper-Spectral-Sentinels/blob/main/report/main.pdf" target="_blank" rel="noopener" class="project-link" aria-label="Spectral Sentinels writeup">
                                     <i class="fas fa-external-link-alt"></i>
                                 </a>
                             </div>
                         </div>
                         <div class="project-tech-stack">
                             <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Machine Learning</span>
-                            <span class="tech-tag">Data Science</span>
+                            <span class="tech-tag">PyTorch</span>
+                            <span class="tech-tag">Traffic analysis</span>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Disaster Classification</h3>
-                        <p class="project-description">
-                            Machine learning model for automated classification of disaster types from textual data 
-                            and social media posts. Implements natural language processing techniques and deep learning 
-                            for accurate emergency response classification.
-                        </p>
+                        <p class="project-category">Security and machine learning</p>
+                        <h3 class="project-title">Spectral Sentinels</h3>
+                        <p class="project-description">Adversarial audit of Whisper, the CCS 2021 frequency-domain malicious-traffic detector. Held-out CIC-IDS2017 evaluation, shortcut-learning controls, black-box and PGD attacks, and randomized smoothing with certificates stated in pad bytes and delay. SIL765, IIT Delhi.</p>
                         <div class="project-features">
-                            <span class="feature-tag">NLP</span>
-                            <span class="feature-tag">Text Classification</span>
-                            <span class="feature-tag">Emergency Response</span>
+                            <span class="feature-tag">Shortcut audit</span>
+                            <span class="feature-tag">PGD transfer</span>
+                            <span class="feature-tag">Certified smoothing</span>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- Terminal Algorithms -->
-                <div class="project-card" data-category="system">
+                <article class="project-card" data-category="systems">
                     <div class="project-image">
-                        <img src="images/projects/interval.png" alt="Terminal Algorithms" class="project-img">
+                        <img src="images/projects/tux.png" alt="Linux kernel gang scheduler" class="project-img">
                         <div class="project-overlay">
                             <div class="project-links">
-                                <a href="https://github.com/koderAP/Terminal-Algos" target="_blank" rel="noopener" class="project-link">
+                                <a href="https://github.com/koderAP/Linux-Kernel-Gang-Scheduler" target="_blank" rel="noopener" class="project-link" aria-label="Linux Gang Scheduler source">
                                     <i class="fab fa-github"></i>
                                 </a>
-                                <a href="https://github.com/koderAP/Terminal-Algos" target="_blank" rel="noopener" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Algorithms</span>
-                            <span class="tech-tag">Data Structures</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Terminal Algorithms</h3>
-                        <p class="project-description">
-                            Implementation of various fundamental algorithms and data structures in Python. 
-                            Features sorting algorithms, graph algorithms, and advanced data structure implementations 
-                            with optimized performance and clear code documentation.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">Algorithm Implementation</span>
-                            <span class="feature-tag">Data Structures</span>
-                            <span class="feature-tag">Performance Analysis</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- ARCADE Game Collection -->
-                <div class="project-card" data-category="ai">
-                    <div class="project-image">
-                        <img src="images/projects/havanah.png" alt="ARCADE Game Collection" class="project-img">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/koderAP/ARCADE" target="_blank" rel="noopener" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="https://github.com/koderAP/ARCADE" target="_blank" rel="noopener" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-tech-stack">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Pygame</span>
-                            <span class="tech-tag">Game Development</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">ARCADE Game Collection</h3>
-                        <p class="project-description">
-                            Comprehensive educational game suite designed for children with learning disabilities and motor skill development challenges. 
-                            Features multiple mini-games including platformer, puzzle solver, memory games, and dodge challenges with interactive storytelling.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">Educational Gaming</span>
-                            <span class="feature-tag">Accessibility Design</span>
-                            <span class="feature-tag">Multi-Game Engine</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Linux Kernel Resource Tracker -->
-                <div class="project-card" data-category="system">
-                    <div class="project-image">
-                        <img src="images/projects/device-driver.png" alt="Linux Kernel Resource Tracker" class="project-img">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/koderAP/Linux-Kernel-Resource-Tracker" target="_blank" rel="noopener" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="https://github.com/koderAP/Linux-Kernel-Resource-Tracker" target="_blank" rel="noopener" class="project-link">
+                                <a href="https://github.com/koderAP/Linux-Kernel-Gang-Scheduler" target="_blank" rel="noopener" class="project-link" aria-label="Linux Gang Scheduler writeup">
                                     <i class="fas fa-external-link-alt"></i>
                                 </a>
                             </div>
                         </div>
                         <div class="project-tech-stack">
                             <span class="tech-tag">C</span>
-                            <span class="tech-tag">Linux Kernel</span>
-                            <span class="tech-tag">System Calls</span>
-                            <span class="tech-tag">Kernel Patch</span>
+                            <span class="tech-tag">Linux kernel</span>
+                            <span class="tech-tag">ARM64</span>
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Linux Kernel Resource Tracker & Limiter</h3>
-                        <p class="project-description">
-                            A comprehensive Linux kernel patch for tracking and limiting heap memory usage and open file descriptors 
-                            for specified processes. Features custom system calls, automatic quota enforcement, procfs interface, 
-                            and cross-architecture support for both x86_64 and ARM64 on kernel versions 6.1.6 and 6.13.4.
-                        </p>
+                        <p class="project-category">Kernel engineering</p>
+                        <h3 class="project-title">Linux Gang Scheduler</h3>
+                        <p class="project-description">ARM64 scheduling class SCHED_GANG, placed between the real-time and fair classes. Threads in a gang run together: the leader is picked first, members are woken with inter-processor interrupts, and the gang is preempted as a unit.</p>
                         <div class="project-features">
-                            <span class="feature-tag">Custom System Calls</span>
-                            <span class="feature-tag">Quota Enforcement</span>
-                            <span class="feature-tag">Procfs Integration</span>
-                            <span class="feature-tag">Cross-Architecture</span>
+                            <span class="feature-tag">SCHED_GANG</span>
+                            <span class="feature-tag">IPI wakeup</span>
+                            <span class="feature-tag">Lock-step preemption</span>
                         </div>
                     </div>
-                </div>
+                </article>
+
+                <article class="project-card" data-category="systems">
+                    <div class="project-image">
+                        <img src="images/projects/device-driver.png" alt="Smart block device driver" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/koderAP/Smart-Block-DeviceDriver" target="_blank" rel="noopener" class="project-link" aria-label="Smart Block Driver source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://github.com/koderAP/Smart-Block-DeviceDriver" target="_blank" rel="noopener" class="project-link" aria-label="Smart Block Driver writeup">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">C</span>
+                            <span class="tech-tag">Linux kernel</span>
+                            <span class="tech-tag">blk-mq</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-category">Kernel engineering</p>
+                        <h3 class="project-title">Smart Block Driver</h3>
+                        <p class="project-description">Linux block driver with a priority-ordered write-back cache. Higher-priority processes are flushed first. Cache size and per-process flush are exposed through procfs, on a blk-mq request path.</p>
+                        <div class="project-features">
+                            <span class="feature-tag">Priority write-back</span>
+                            <span class="feature-tag">procfs control</span>
+                            <span class="feature-tag">Per-process flush</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="systems">
+                    <div class="project-image">
+                        <img src="images/projects/tux-2.jpg" alt="Linux kernel resource tracker" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/koderAP/Linux-Kernel-Resource-Tracker" target="_blank" rel="noopener" class="project-link" aria-label="Kernel Resource Tracker source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://github.com/koderAP/Linux-Kernel-Resource-Tracker" target="_blank" rel="noopener" class="project-link" aria-label="Kernel Resource Tracker writeup">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">C</span>
+                            <span class="tech-tag">Linux kernel</span>
+                            <span class="tech-tag">System calls</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-category">Kernel engineering</p>
+                        <h3 class="project-title">Kernel Resource Tracker</h3>
+                        <p class="project-description">Patch for Linux 6.1 and 6.13 that tracks heap and open files per process and kills a task that crosses its quota. New system calls, a procfs status file, and builds for x86_64 and ARM64. COL331, IIT Delhi.</p>
+                        <div class="project-features">
+                            <span class="feature-tag">Heap and fd quotas</span>
+                            <span class="feature-tag">SIGKILL enforcement</span>
+                            <span class="feature-tag">x86_64 and ARM64</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="systems">
+                    <div class="project-image">
+                        <img src="images/projects/aegis.svg" alt="AEGIS gossip failure detector" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/koderAP/AEGIS" target="_blank" rel="noopener" class="project-link" aria-label="AEGIS source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://github.com/koderAP/AEGIS" target="_blank" rel="noopener" class="project-link" aria-label="AEGIS writeup">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">Rust</span>
+                            <span class="tech-tag">UDP</span>
+                            <span class="tech-tag">Tokio</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-category">Distributed systems</p>
+                        <h3 class="project-title">AEGIS</h3>
+                        <p class="project-description">Rust failure detector. Sentinels gossip heartbeats over UDP and confirm a failure only after a k-of-n quorum, then emit a structured SOS event. Single binary, with a multi-node localhost demo.</p>
+                        <div class="project-features">
+                            <span class="feature-tag">Epidemic gossip</span>
+                            <span class="feature-tag">Quorum votes</span>
+                            <span class="feature-tag">SOS events</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="research">
+                    <div class="project-image">
+                        <img src="images/projects/mdc.svg" alt="Multiple descriptions coding" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/koderAP/SIV864-Multiple-Descriptions-Coding" target="_blank" rel="noopener" class="project-link" aria-label="Multiple Descriptions Coding source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://github.com/koderAP/SIV864-Multiple-Descriptions-Coding" target="_blank" rel="noopener" class="project-link" aria-label="Multiple Descriptions Coding writeup">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Signal processing</span>
+                            <span class="tech-tag">Numpy</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-category">Media research</p>
+                        <h3 class="project-title">Multiple Descriptions Coding</h3>
+                        <p class="project-description">Image, video, and audio codecs that survive packet loss by sending redundant descriptions. Compares polyphase, MDSQ, and PCT against a proposed FA-HMDC codec on Bernoulli and Gilbert-Elliott channels. Numpy only. SIV864, IIT Delhi.</p>
+                        <div class="project-features">
+                            <span class="feature-tag">FA-HMDC</span>
+                            <span class="feature-tag">Gilbert-Elliott loss</span>
+                            <span class="feature-tag">PSNR and SSIM</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="networking">
+                    <div class="project-image">
+                        <img src="images/projects/sdn.png" alt="Congestion-aware SDN routing with Ryu" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/koderAP/SDN-with-ryu" target="_blank" rel="noopener" class="project-link" aria-label="Congestion-Aware SDN source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://github.com/koderAP/SDN-with-ryu" target="_blank" rel="noopener" class="project-link" aria-label="Congestion-Aware SDN writeup">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Ryu</span>
+                            <span class="tech-tag">OpenFlow</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-category">Networking</p>
+                        <h3 class="project-title">Congestion-Aware SDN</h3>
+                        <p class="project-description">Ryu controllers on Mininet: a hub, a learning switch, a spanning tree, delay-weighted shortest paths, and rerouting whose link cost adds live OpenFlow port congestion to measured delay.</p>
+                        <div class="project-features">
+                            <span class="feature-tag">Congestion-aware paths</span>
+                            <span class="feature-tag">Mininet</span>
+                            <span class="feature-tag">Spanning tree</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="networking">
+                    <div class="project-image">
+                        <img src="images/projects/tcpudp.svg" alt="TCP-like reliability and congestion control over UDP" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/koderAP/TCP-Like-UDP" target="_blank" rel="noopener" class="project-link" aria-label="TCP over UDP source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://github.com/koderAP/TCP-Like-UDP" target="_blank" rel="noopener" class="project-link" aria-label="TCP over UDP writeup">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Mininet</span>
+                            <span class="tech-tag">Transport</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-category">Networking</p>
+                        <h3 class="project-title">TCP over UDP</h3>
+                        <p class="project-description">Reliable file transfer over UDP in Mininet. Cumulative acknowledgements, retransmission, and fast recovery, then TCP Reno and TCP Cubic, with loss, delay, and Jain fairness experiments on a dumbbell.</p>
+                        <div class="project-features">
+                            <span class="feature-tag">Reno and Cubic</span>
+                            <span class="feature-tag">Fast recovery</span>
+                            <span class="feature-tag">Jain fairness</span>
+                        </div>
+                    </div>
+                </article>
             </div>
-            
+
             <div class="projects-cta">
                 <p>Want to see more projects?</p>
                 <a href="https://github.com/koderAP" target="_blank" rel="noopener" class="btn btn-outline">
@@ -965,7 +991,7 @@
     </button>
 
     <!-- Scripts -->
-    <script src="scripts.js?v=2025-06-15-force"></script>
+    <script src="scripts.js?v=2026-12-09-cards"></script>
     <!-- Last updated: 2025-06-15 -->
 </body>
 </html>

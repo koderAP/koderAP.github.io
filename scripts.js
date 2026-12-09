@@ -234,7 +234,7 @@ function initTypewriterEffect() {
     const typewriterElement = document.querySelector('.typewriter');
     if (!typewriterElement) return;
     
-    const texts = ['System Programmer', 'Linux Kernel Developer', 'AI Enthusiast', 'Computer Science Student'];
+    const texts = ['Systems Engineer', 'ML Researcher', 'Linux Kernel Developer', 'CSE, IIT Delhi'];
     let textIndex = 0;
     let charIndex = 0;
     let isDeleting = false;

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#1c1917"/>
+  <rect width="10" height="450" fill="#ff7849"/>
+  <circle cx="680" cy="80" r="90" fill="#2a2420"/>
+  <circle cx="720" cy="360" r="140" fill="#241f1c"/>
+  <text x="48" y="180" fill="#ff7849" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" letter-spacing="3">SYSTEMS</text>
+  <text x="48" y="248" fill="#faf7f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="700">MyHarness</text>
+  <text x="48" y="300" fill="#d6d3d1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24">Agent control plane</text>
+</svg>
