@@ -1,9 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
-  <rect width="800" height="450" fill="#1c1917"/>
-  <rect width="10" height="450" fill="#ff7849"/>
-  <circle cx="680" cy="80" r="90" fill="#2a2420"/>
-  <circle cx="720" cy="360" r="140" fill="#241f1c"/>
-  <text x="48" y="180" fill="#ff7849" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" letter-spacing="3">NETWORKING</text>
-  <text x="48" y="248" fill="#faf7f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="700">TCP over UDP</text>
-  <text x="48" y="300" fill="#d6d3d1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24">Reno and Cubic</text>
+  <rect width="800" height="450" fill="#f6efe8"/>
+
+  <path d="M70 360 H740 M70 70 V360" stroke="#d9cfc4" stroke-width="2"/>
+  <path d="M70 360
+           C 110 360, 120 300, 150 250
+           C 180 200, 200 150, 230 120
+           L 250 150
+           L 300 100
+           L 340 150
+           C 380 110, 420 90, 470 70
+           L 500 160
+           C 540 120, 600 90, 680 80
+           L 710 140" fill="none" stroke="#ff7849" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M230 120 L250 150 L300 100" fill="none" stroke="#1a1412" stroke-width="3"/>
+  <circle cx="230" cy="120" r="6" fill="#1a1412"/>
+  <circle cx="470" cy="70" r="6" fill="#1a1412"/>
+  <text x="188" y="108" fill="#9a3412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">loss</text>
+  <text x="430" y="58" fill="#9a3412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">loss</text>
+  <text x="90" y="200" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">slow start</text>
+  <text x="520" y="200" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">congestion avoidance</text>
+  <text x="70" y="410" fill="#1a1412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">TCP over UDP</text>
+  <text x="280" y="410" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">Reno and Cubic window</text>
+
 </svg>

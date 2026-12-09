@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#171311"/>
+
+  <g>
+    <rect x="120" y="250" width="420" height="46" rx="8" fill="#4a342c"/>
+    <rect x="140" y="196" width="380" height="46" rx="8" fill="#6b4034"/>
+    <rect x="160" y="142" width="340" height="46" rx="8" fill="#a35238"/>
+    <rect x="250" y="78" width="300" height="52" rx="8" fill="#ff7849"/>
+  </g>
+  <text x="268" y="110" fill="#1a1412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700">priority 0  →  flush</text>
+  <text x="176" y="172" fill="#fff7f2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">priority 1</text>
+  <text x="156" y="226" fill="#fff7f2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">priority 2</text>
+  <text x="136" y="280" fill="#e7d6cc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">priority 3</text>
+  <ellipse cx="640" cy="250" rx="70" ry="28" fill="none" stroke="#ffb089" stroke-width="6"/>
+  <ellipse cx="640" cy="236" rx="70" ry="28" fill="none" stroke="#ffb089" stroke-width="6"/>
+  <ellipse cx="640" cy="222" rx="70" ry="28" fill="#2a211c" stroke="#ff7849" stroke-width="6"/>
+  <path d="M540 104 H590" stroke="#ff7849" stroke-width="4"/>
+  <path d="M590 96 l16 8 -16 8" fill="#ff7849"/>
+  <text x="48" y="360" fill="#fff7f2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">Smart block</text>
+  <text x="230" y="360" fill="#a89084" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">priority write-back</text>
+
+</svg>

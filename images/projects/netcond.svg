@@ -1,9 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
-  <rect width="800" height="450" fill="#1c1917"/>
-  <rect width="10" height="450" fill="#ff7849"/>
-  <circle cx="680" cy="80" r="90" fill="#2a2420"/>
-  <circle cx="720" cy="360" r="140" fill="#241f1c"/>
-  <text x="48" y="180" fill="#ff7849" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" letter-spacing="3">ML RESEARCH</text>
-  <text x="48" y="248" fill="#faf7f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="700">netcond</text>
-  <text x="48" y="300" fill="#d6d3d1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24">Causal traffic model</text>
+  <rect width="800" height="450" fill="#171311"/>
+
+  <circle cx="90" cy="180" r="28" fill="#ff7849"/>
+  <circle cx="250" cy="180" r="18" fill="#3a2c26" stroke="#ffb089" stroke-width="4"/>
+  <circle cx="250" cy="300" r="18" fill="#3a2c26" stroke="#ffb089" stroke-width="4"/>
+  <path d="M118 180 H210" stroke="#ff7849" stroke-width="8" stroke-linecap="round"/>
+  <path d="M268 180 C 330 180, 330 120, 390 120" fill="none" stroke="#ffb089" stroke-width="4"/>
+  <path d="M268 300 C 330 300, 330 340, 390 340" fill="none" stroke="#ff7849" stroke-width="8"/>
+  <!-- jammed packets on congested branch -->
+  <g fill="#ff7849">
+    <rect x="300" y="328" width="16" height="10" rx="2"/>
+    <rect x="320" y="328" width="16" height="10" rx="2"/>
+    <rect x="340" y="328" width="16" height="10" rx="2"/>
+    <rect x="360" y="328" width="10" height="10" rx="2"/>
+  </g>
+  <g fill="#ffb089">
+    <rect x="300" y="112" width="14" height="8" rx="2"/>
+    <rect x="360" y="112" width="14" height="8" rx="2"/>
+  </g>
+  <text x="70" y="230" fill="#e7d6cc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">app</text>
+  <text x="400" y="112" fill="#ffb089" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700">do(lan)</text>
+  <text x="400" y="324" fill="#ff7849" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700">do(congested)</text>
+  <!-- two trace panels -->
+  <rect x="520" y="70" width="230" height="120" rx="12" fill="#241c18"/>
+  <rect x="520" y="214" width="230" height="120" rx="12" fill="#241c18"/>
+  <g fill="#ffb089">
+    <rect x="544" y="128" width="6" height="36"/><rect x="570" y="116" width="6" height="48"/>
+    <rect x="620" y="122" width="6" height="42"/><rect x="680" y="110" width="6" height="54"/>
+  </g>
+  <g fill="#ff7849">
+    <rect x="548" y="292" width="6" height="18"/><rect x="640" y="280" width="6" height="30"/><rect x="700" y="286" width="6" height="24"/>
+  </g>
+  <text x="540" y="96" fill="#a89084" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">same session</text>
+  <text x="540" y="240" fill="#a89084" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">2× RTT</text>
+  <text x="48" y="410" fill="#fff7f2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">netcond</text>
+  <text x="168" y="410" fill="#a89084" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">traffic under do(c)</text>
+
 </svg>

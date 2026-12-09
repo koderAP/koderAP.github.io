@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f6efe8"/>
+
+  <text x="70" y="92" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">PID</text>
+  <text x="180" y="92" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">HEAP</text>
+  <text x="470" y="92" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">FILES</text>
+  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" fill="#1a1412">
+    <text x="70" y="150">412</text>
+    <text x="70" y="230">880</text>
+    <text x="70" y="310">905</text>
+  </g>
+  <g>
+    <rect x="180" y="128" width="240" height="22" rx="6" fill="#e7ddd4"/>
+    <rect x="180" y="208" width="240" height="22" rx="6" fill="#e7ddd4"/>
+    <rect x="180" y="288" width="240" height="22" rx="6" fill="#e7ddd4"/>
+    <rect x="180" y="128" width="120" height="22" rx="6" fill="#1a1412"/>
+    <rect x="180" y="208" width="250" height="22" rx="6" fill="#ff7849"/>
+    <rect x="180" y="288" width="90" height="22" rx="6" fill="#1a1412"/>
+    <path d="M400 112 V160" stroke="#9a3412" stroke-width="2" stroke-dasharray="3 3"/>
+    <rect x="470" y="128" width="180" height="22" rx="6" fill="#e7ddd4"/>
+    <rect x="470" y="208" width="180" height="22" rx="6" fill="#e7ddd4"/>
+    <rect x="470" y="288" width="180" height="22" rx="6" fill="#e7ddd4"/>
+    <rect x="470" y="128" width="70" height="22" rx="6" fill="#1a1412"/>
+    <rect x="470" y="208" width="200" height="22" rx="6" fill="#ff7849"/>
+    <rect x="470" y="288" width="40" height="22" rx="6" fill="#1a1412"/>
+  </g>
+  <rect x="680" y="196" width="78" height="36" rx="8" fill="#ff7849"/>
+  <text x="694" y="220" fill="#1a1412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700">KILL</text>
+  <text x="70" y="390" fill="#1a1412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">Resource tracker</text>
+  <text x="310" y="390" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">quota, then SIGKILL</text>
+
+</svg>

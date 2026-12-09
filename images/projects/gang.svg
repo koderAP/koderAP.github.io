@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f6efe8"/>
+
+  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#7c6a5e">
+    <text x="150" y="78" text-anchor="middle">CPU0</text>
+    <text x="310" y="78" text-anchor="middle">CPU1</text>
+    <text x="470" y="78" text-anchor="middle">CPU2</text>
+    <text x="630" y="78" text-anchor="middle">CPU3</text>
+  </g>
+  <g fill="#e4d9cf">
+    <rect x="108" y="108" width="84" height="36" rx="8"/>
+    <rect x="428" y="168" width="84" height="36" rx="8"/>
+    <rect x="268" y="288" width="84" height="36" rx="8"/>
+    <rect x="588" y="288" width="84" height="36" rx="8"/>
+    <rect x="108" y="348" width="84" height="28" rx="8"/>
+  </g>
+  <g fill="#ff7849">
+    <rect x="108" y="220" width="84" height="48" rx="8"/>
+    <rect x="268" y="220" width="84" height="48" rx="8"/>
+    <rect x="428" y="220" width="84" height="48" rx="8"/>
+    <rect x="588" y="220" width="84" height="48" rx="8"/>
+  </g>
+  <path d="M96 214 H740" stroke="#9a3412" stroke-width="2"/>
+  <path d="M96 274 H740" stroke="#9a3412" stroke-width="2"/>
+  <text x="48" y="200" fill="#9a3412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">together</text>
+  <text x="48" y="420" fill="#1a1412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">SCHED_GANG</text>
+  <text x="250" y="420" fill="#7c6a5e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">four cores, one instant</text>
+
+</svg>
